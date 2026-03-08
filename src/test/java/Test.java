@@ -72,5 +72,15 @@ class StudentsTest {
         student.setName("Новомир");
         assertEquals("Новомир", student.getName());
     }
+
+    @Test
+    void testToString() {
+
+        Student student = new Student("Олег");
+        student.addGrade(3);
+        student.addGrade(4);
+        String expected = "Student{name=Олег, marks=[3, 4]}";
+        assertEquals(expected, student.toString(), "Метод toString должен возвращать корректную строку");
+    }
 }
 
