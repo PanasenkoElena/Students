@@ -2,6 +2,9 @@ target/
 !.mvn/wrapper/maven-wrapper.jar
 !**/src/main/**/target/
 !**/src/test/**/target/
+.idea/
+out/
+*.iml
 
 ### IntelliJ IDEA ###
 .idea/modules.xml
@@ -12,6 +15,4 @@ target/
 *.iml
 *.ipr
 
-.idea/
-out/
-*.iml
+
